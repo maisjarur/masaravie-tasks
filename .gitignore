@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+.env
+.env.example
+.env.local
+.env.production
+prisma/dev.db
+prisma/dev.db-journal
+coverage/
+test-results/
+playwright-report/
